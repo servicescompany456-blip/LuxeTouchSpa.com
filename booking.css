@@ -1,0 +1,355 @@
+/* ===========================
+   BOOKING HERO
+=========================== */
+
+.booking-hero{
+    height:45vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1800&auto=format&fit=crop")
+    center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    margin-top:80px;
+}
+
+.booking-hero .overlay{
+    padding:20px;
+}
+
+.booking-hero h1{
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.booking-hero p{
+    font-size:22px;
+    color:#fff;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   BOOKING SECTION
+=========================== */
+
+.booking-section{
+    width:100%;
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+    background:#0d0d0d;
+}
+
+/* ===========================
+   BOOKING CARD
+=========================== */
+
+.booking-card{
+    background:#161616;
+    border-radius:20px;
+    padding:40px;
+    border:1px solid rgba(212,175,55,.25);
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.booking-card h2{
+    color:#d4af37;
+    margin-bottom:35px;
+    text-align:center;
+    font-size:32px;
+}
+
+.booking-card h2 i{
+    margin-right:10px;
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.input-box{
+    margin-bottom:22px;
+}
+
+.input-box label{
+    display:block;
+    color:#fff;
+    margin-bottom:8px;
+    font-size:15px;
+    font-weight:600;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#242424;
+    color:#fff;
+    font-size:15px;
+    transition:.3s;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+    border:1px solid #d4af37;
+    box-shadow:0 0 10px rgba(212,175,55,.4);
+}
+
+.input-box textarea{
+    min-height:140px;
+    resize:vertical;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.booking-btn{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:50px;
+    background:#d4af37;
+    color:#000;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.booking-btn:hover{
+    background:#f3cf63;
+    transform:translateY(-4px);
+    box-shadow:0 15px 30px rgba(212,175,55,.35);
+}
+
+.booking-btn i{
+    margin-left:10px;
+}
+
+/* ===========================
+   RIGHT INFO PANEL
+=========================== */
+
+.booking-info{
+    background:#161616;
+    border-radius:20px;
+    padding:35px;
+    border:1px solid rgba(212,175,55,.25);
+    height:fit-content;
+    position:sticky;
+    top:120px;
+}
+
+.booking-info h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+.info{
+    display:flex;
+    gap:18px;
+    margin-bottom:30px;
+    align-items:flex-start;
+}
+
+.info i{
+    font-size:28px;
+    color:#d4af37;
+    min-width:40px;
+}
+
+.info h3{
+    color:#fff;
+    margin-bottom:8px;
+}
+
+.info p{
+    color:#bbb;
+    line-height:1.7;
+}
+
+/* ===========================
+   ACTIVE MENU
+=========================== */
+
+nav ul li a.active{
+    color:#d4af37;
+}
+
+/* ===========================
+   INPUT PLACEHOLDER
+=========================== */
+
+::placeholder{
+    color:#999;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+.booking-card::-webkit-scrollbar{
+    width:6px;
+}
+
+.booking-card::-webkit-scrollbar-thumb{
+    background:#d4af37;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+.booking-card,
+.booking-info{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:992px){
+
+.booking-section{
+
+grid-template-columns:1fr;
+
+}
+
+.booking-info{
+
+position:relative;
+top:0;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.booking-hero{
+
+height:35vh;
+
+}
+
+.booking-hero h1{
+
+font-size:38px;
+
+}
+
+.booking-hero p{
+
+font-size:16px;
+
+}
+
+.row{
+
+grid-template-columns:1fr;
+
+}
+
+.booking-card{
+
+padding:25px;
+
+}
+
+.booking-info{
+
+padding:25px;
+
+}
+
+.booking-card h2{
+
+font-size:26px;
+
+}
+
+.booking-btn{
+
+font-size:16px;
+
+padding:16px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.booking-hero h1{
+
+font-size:30px;
+
+}
+
+.booking-hero p{
+
+font-size:15px;
+
+}
+
+.booking-section{
+
+padding:50px 15px;
+
+}
+
+.booking-card{
+
+padding:20px;
+
+}
+
+.booking-info{
+
+padding:20px;
+
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+
+padding:13px;
+
+}
+
+}

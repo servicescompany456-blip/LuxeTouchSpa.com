@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services | Luxe Touch Salon & Spa</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/jpeg" href="image/image1.jpg">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+.services-page{
+    padding:120px 8% 80px;
+    background:#0d0d0d;
+    color:#fff;
+}
+
+.page-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.page-title h1{
+    font-size:50px;
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.page-title p{
+    color:#ccc;
+    max-width:700px;
+    margin:auto;
+}
+
+.service-section{
+    margin-bottom:80px;
+}
+
+.service-image{
+    width:100%;
+    height:450px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:30px;
+}
+
+.service-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.service-section h2{
+    color:#d4af37;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:#161616;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid rgba(212,175,55,.2);
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    border-color:#d4af37;
+}
+
+.service-card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d4af37;
+    font-size:24px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.book-btn{
+    display:inline-block;
+    background:#d4af37;
+    color:#000;
+    padding:12px 25px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:700;
+}
+
+.book-btn:hover{
+    background:#f1c94a;
+}
+
+.back-btn{
+    display:block;
+    width:max-content;
+    margin:50px auto 0;
+    color:#d4af37;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.page-title h1{
+    font-size:35px;
+}
+
+.service-image{
+    height:250px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<section class="services-page">
+
+<div class="page-title">
+<h1>Our Premium Services</h1>
+<p>
+Experience luxury grooming, beauty treatments,
+and relaxing massage services tailored for both
+men and women.
+</p>
+</div>
+
+<!-- MASSAGE -->
+
+<div class="service-section">
+
+<div class="service-image">
+<img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200" alt="Massage">
+</div>
+
+<h2>Massage Therapy</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>30 Minutes Massage</h3>
+<p>Quick relaxation session.</p>
+<div class="price">$70</div>
+<a href="booking.html?service=30%20Minutes%20Massage" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>60 Minutes Massage</h3>
+<p>Full body relaxation treatment.</p>
+<div class="price">$120</div>
+<a href="booking.html?service=60%20Minutes%20Massage" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Deep Tissue Massage</h3>
+<p>Relieve muscle tension and stress.</p>
+<div class="price">$150</div>
+<a href="booking.html?service=Deep%20Tissue%20Massage" class="book-btn">
+Book Now
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- MEN -->
+
+<div class="service-section">
+
+<div class="service-image">
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=1200" alt="Barbershop">
+</div>
+
+<h2>Men's Grooming & Barbing</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Men Haircut</h3>
+<p>Modern and classic haircut styles.</p>
+<div class="price">$45</div>
+<a href="booking.html?service=Men%20Haircut" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Beard Trim</h3>
+<p>Professional beard shaping.</p>
+<div class="price">$25</div>
+<a href="booking.html?service=Beard%20Trim" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>VIP Grooming</h3>
+<p>Premium haircut and grooming package.</p>
+<div class="price">$75</div>
+<a href="booking.html?service=VIP%20Grooming" class="book-btn">
+Book Now
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- WOMEN -->
+
+<div class="service-section">
+
+<div class="service-image">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200" alt="Hair Salon">
+</div>
+
+<h2>Women's Hairdressing & Beauty</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Hair Styling</h3>
+<p>Professional styling for every occasion.</p>
+<div class="price">$50</div>
+<a href="booking.html?service=Hair%20Styling" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Braiding</h3>
+<p>Beautiful braiding by experts.</p>
+<div class="price">$70</div>
+<a href="booking.html?service=Braiding" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Hair Coloring</h3>
+<p>Premium color treatment services.</p>
+<div class="price">$80</div>
+<a href="booking.html?service=Hair%20Coloring" class="book-btn">
+Book Now
+</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- TATTOO -->
+
+<div class="service-section">
+
+<div class="service-image">
+<img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=1200" alt="Tattoo Studio">
+</div>
+
+<h2>Tattoo Studio</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Small Tattoo</h3>
+<p>Simple custom tattoo design (up to 3 inches).</p>
+<div class="price">$170</div>
+<a href="booking.html?service=Small%20Tattoo" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Medium Tattoo</h3>
+<p>Professional medium-size tattoo with premium ink.</p>
+<div class="price">$250</div>
+<a href="booking.html?service=Medium%20Tattoo" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Large Tattoo</h3>
+<p>Detailed large tattoo artwork by experienced artists.</p>
+<div class="price">$450</div>
+<a href="booking.html?service=Large%20Tattoo" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Half Sleeve Tattoo</h3>
+<p>Creative half-sleeve tattoo design and shading.</p>
+<div class="price">$550</div>
+<a href="booking.html?service=Half%20Sleeve%20Tattoo" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Full Sleeve Tattoo</h3>
+<p>Complete sleeve tattoo with custom artwork.</p>
+<div class="price">$900</div>
+<a href="booking.html?service=Full%20Sleeve%20Tattoo" class="book-btn">
+Book Now
+</a>
+</div>
+
+<div class="service-card">
+<h3>Tattoo Consultation</h3>
+<p>Meet with our tattoo artist to discuss your design ideas.</p>
+<div class="price">FREE</div>
+<a href="booking.html?service=Tattoo%20Consultation" class="book-btn">
+Book Now
+</a>
+</div>
+
+</div>
+
+</div>
+
+<a href="index.html" class="back-btn">
+← Back to Home
+</a>
+
+</section>
+
+</body>
+</html>
